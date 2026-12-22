@@ -2,6 +2,9 @@
 
 ![osu_filter_sync 图标](app_icon_preview.png)
 
+> 本仓库是 [FuRoRan/osu_collection](https://github.com/FuRoRan/osu_collection) 的修改版（MIT 许可证），由「芙萝兰的右竖井管」加入了游戏内搜索面板、自动谱面库和一键启动。
+> 这些改动已[提交给原仓库](https://github.com/FuRoRan/osu_collection/pull/1)。本仓库的 Release 不是原作者发布的，遇到问题请不要找原作者。
+
 > 仓库名沿用 **osu_collection**（本软件此前叫 osu_collection，现由 `osu_filter_sync` 完全取代）。
 
 给 **osu!mania** 玩家的 Windows 工具（中文界面）：按星数、LN 占比、键型、难度筛选谱面，**直接在 osu! 选歌界面里生效**。
@@ -11,7 +14,7 @@
 
 ## 快速开始
 
-1. 到 [Releases](https://github.com/FuRoRan/osu_collection/releases/latest) 下载 `osu_filter_sync-win-x64.zip`，解压到一个**普通文件夹**（不要放在 `Program Files`，程序需要在自己的目录里写文件）。
+1. 到 [Releases](https://github.com/Slaning/osu_collection/releases/latest) 下载 `osu_filter_sync-win-x64.zip`，解压到一个**普通文件夹**（不要放在 `Program Files`，程序需要在自己的目录里写文件）。
 2. 双击 `osu_filter_sync.exe`，点「浏览…」选择 osu! 目录。之后会自动扫描，并在后台分析星数、键型和难度。
 3. 打开 osu! 进入选歌界面，在软件里改条件，选歌列表会跟着变。
 
@@ -99,7 +102,7 @@
 `C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe`，无需安装 Visual Studio 或 .NET SDK）以及 PowerShell 5.1+：
 
 ```powershell
-git clone https://github.com/FuRoRan/osu_collection.git
+git clone https://github.com/Slaning/osu_collection.git
 cd osu_collection
 .\build.ps1            # 编译出 osu_filter_sync.exe
 .\build.ps1 -Release   # 额外打包 dist\osu_filter_sync-win-x64.zip（缺少分析器、hook 或便携版 node 时会报错并说明怎么补）
